@@ -1,11 +1,27 @@
 # Plub-Supanut Project Standard
 
+<a href="https://github.com/Plub-Supanut/plub-standard/releases/latest"><img src="https://img.shields.io/github/v/release/Plub-Supanut/plub-standard?style=flat-square&label=release" alt="Latest release"></a>
+<a href="https://github.com/Plub-Supanut/plub-standard/actions/workflows/ci.yml"><img src="https://github.com/Plub-Supanut/plub-standard/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey?style=flat-square" alt="License CC BY 4.0"></a>
+
 มาตรฐานกลางสำหรับทุก repo ของ **Plub-Supanut** — ใช้เป็น checklist ตั้งแต่ตั้ง repo จนถึง release
 เพื่อให้ทุกโปรเจกต์เปิดมาดูแล้วรู้ทันทีว่าคืออะไร ใช้ยังไง และเชื่อถือผลลัพธ์ได้
 
 ## เอกสาร
 
 - **[GITHUB_STANDARD.md](GITHUB_STANDARD.md)** — มาตรฐานฉบับเต็ม (metadata, README, release, CI, license)
+- **[docs/releases/TEMPLATE.md](docs/releases/TEMPLATE.md)** — เทมเพลต release notes (คัดลอกไปเป็น `docs/releases/vX.Y.Z.md`)
+
+## โครงสร้าง repo
+
+```text
+GITHUB_STANDARD.md        มาตรฐานฉบับเต็ม
+CHANGELOG.md              Keep a Changelog
+LICENSE                   CC BY 4.0
+docs/releases/            release notes (vX.Y.Z.md) + TEMPLATE.md
+scripts/check.py          ตรวจ relative link · release notes · CHANGELOG
+.github/                  CI, PR template, issue template
+```
 
 ## หลักจำง่าย
 

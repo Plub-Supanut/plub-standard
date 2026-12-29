@@ -1,0 +1,48 @@
+name: ข้อเสนอปรับมาตรฐาน
+description: เสนอเพิ่ม/แก้/ถอนข้อกำหนดใน Plub-Supanut Project Standard
+title: "[ข้อเสนอ] "
+labels: ["standard"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: เกี่ยวกับหัวข้อไหนของ GITHUB_STANDARD.md
+      options:
+        - 1. หลักการ 5 ข้อ
+        - 2. Definition of Done
+        - 3. Repo naming & metadata
+        - 4. README blueprint
+        - 5. Versioning & release policy
+        - 6. Commit, branch และ PR
+        - 7. Repo page
+        - 8. งานเนื้อหา medical/education
+        - 9. Automation (CI / publish)
+        - 10. Checklist repo ใหม่
+        - 11. นิยามของ "เสร็จ"
+        - อื่น ๆ / หลายหัวข้อ
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: ปัญหาที่เจอ
+      description: อะไรทำให้ต้องแก้มาตรฐาน (ยกตัวอย่าง repo/งานจริง)
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: ข้อเสนอ
+      description: ควรเขียนอย่างไร — ถ้าเป็นกฎใหม่ ใส่ตัวอย่างประกอบด้วย
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: ผลกระทบ
+      options:
+        - ทุก repo ต้องทำตาม (breaking)
+        - repo ใหม่เท่านั้น
+        - แค่คำอธิบาย/ตัวอย่าง
+    validations:
+      required: true

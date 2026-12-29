@@ -140,7 +140,7 @@ README ที่ดีควรเรียงตามนี้:
 ### Release checklist
 
 - [ ] อัปเดต `CHANGELOG.md` แล้ว
-- [ ] เขียน `docs/releases/vX.Y.Z.md` แล้ว (เริ่มจาก [`docs/releases/TEMPLATE.md`](releases/TEMPLATE.md))
+- [ ] เขียน `docs/releases/vX.Y.Z.md` แล้ว (เริ่มจาก [`docs/releases/TEMPLATE.md`](docs/releases/TEMPLATE.md))
 - [ ] `python build.py` แล้ว committed output ไม่ stale
 - [ ] `python scripts/check.py` ผ่าน
 - [ ] ตรวจหน้าเว็บจริง (desktop + mobile) ถ้ามี UI change

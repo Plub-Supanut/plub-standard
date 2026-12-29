@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GITHUB_STANDARD.md
+    url: https://github.com/Plub-Supanut/plub-standard/blob/main/GITHUB_STANDARD.md
+    about: มาตรฐานฉบับเต็มที่ใช้กับทุก repo
